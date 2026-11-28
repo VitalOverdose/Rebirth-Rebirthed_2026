@@ -28,6 +28,8 @@ The Drive link is a folder, not a verified direct link to a particular ZIP. ReBi
 
 The patch author recommends disabling Windows compatibility mode for the ReBirth files. See the [original patch instructions](https://github.com/TheKikGen/REBIRTH-NOCD) for details.
 
+**Display tip:** If ReBirth's interface looks too small, try increasing Windows display scaling to 150–200%, depending on your monitor size and resolution. You can adjust this under **Settings → System → Display → Scale**.
+
 The script copies the DAT and patch files before launching the bundled installer. Confirm that the bundled installer uses the same installation directory and that the finished installation works on your system.
 
 ## Repository contents
