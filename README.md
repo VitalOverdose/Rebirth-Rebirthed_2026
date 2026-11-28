@@ -8,6 +8,15 @@ Huge thanks to **Propellerhead Software** for creating ReBirth, and to **[TheKik
 
 Thanks also to whoever prepared and shared the ReBirth download linked by the patch project. Your work makes it much easier for people to revisit this classic. We haven't been able to verify the package creator's name, so if you know who should be credited, please let us know.
 
+## How to build your windows 64 installer
+So you will be downloading 3 things
+- the zip containing the cutdown rebirth original install files
+- The entire patch repository No-CD patch forom Git (props to the guys who put this together)
+- Ino Setup : this is a install builder which i have made a script for thats going to make you a single exe file to install Rebirth on win 64. Its called Rebirth_Setup.iss
+- Rebirth_Setup.iss is basically a set of instructions for "ino setup" on how to build your installer and bypass the CD check (its expecting rebirth to be run from a cd) the original rebirth does when it loads up
+
+To start make yourself a empty folder you put your project files into. Call it whatever, the names not important.
+
 ## Downloads
 
 - **ReBirth files:** [Google Drive download folder](https://drive.google.com/drive/folders/1muEbBjOEPWV8sfCPhCAeE2MOysGMLiUH?usp=sharing), linked directly from TheKikGen's README. Look there for the ReBirth package; the build expects the 64-bit installer and the two disc data files listed below.
