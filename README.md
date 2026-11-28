@@ -22,6 +22,15 @@ To start this off go make yourself a empty folder for you put your project files
 - **No-CD patch:** [TheKikGen/REBIRTH-NOCD](https://github.com/TheKikGen/REBIRTH-NOCD). Download the repository files, including the launcher executables.
 - **Build tool:** [Inno Setup](https://jrsoftware.org/isinfo.php).
 
+### Downloading the no-CD patch from GitHub
+
+1. Open the [no-CD patch repository](https://github.com/TheKikGen/REBIRTH-NOCD).
+2. Click the green **Code** button near the top of the file list.
+3. In the menu that opens, click **Download ZIP**.
+4. Save the ZIP file; you will extract it into your `Everything` folder in the steps below.
+
+![GitHub patch repository showing the Code menu and Download ZIP option](PatchGit.jpg)
+
 The Drive link is a folder, not a verified direct link to a particular ZIP. ReBirth, its disc data, the patch binaries and the finished installer are not included in this repository.
 
 ## Build the installer
