@@ -27,13 +27,14 @@ The Drive link is a folder, not a verified direct link to a particular ZIP. ReBi
 ## Build the installer
 
 1. In your project folder create a folder called `Everything`
-2. My Rebirth-Rebirthed_2026 repository containing `Rebirth_Setup.iss`.
+2. Download `Rebirth_Setup.iss` from this repository.
 3. Add Rebirth_Setup.iss into your project folder next to your folder `Everything`
 4. Extract the rebirth zip into your 'Everything' folder
 5. Extract the contents of the downloaded no-CD patch repository in `Everything\REBIRTH-NOCD-main\`, including `rblaunch.bat` and the patch launcher files.
 
 you should now have a project folder structure like this
 
+```text
 Your project folder/
 ├── Rebirth_Setup.iss
 └── Everything/
@@ -46,6 +47,7 @@ Your project folder/
         ├── rblaunch.bat
         ├── PatchLauncher32.exe
         └── other patch files
+```
 
 6. Install Inno Setup 
 7. Open `Rebirth_Setup.iss` in Inno Setup and compile it. 
@@ -53,6 +55,7 @@ Your project folder/
 
 you should now have this
 
+```text
 Your project folder/
 ├── Rebirth_Setup.iss
 ├── ReBirth_RB-338_Complete_Setup.exe <<------This is your final installer for Rebirth
@@ -66,8 +69,9 @@ Your project folder/
         ├── rblaunch.bat
         ├── PatchLauncher32.exe
         └── other patch files
+```
 
-8. Run the resulting installer as an administrator and follow the bundled ReBirth setup. Launch ReBirth using the Start menu shortcut.
+9. Run the resulting installer as an administrator and follow the bundled ReBirth setup. Launch ReBirth using the Start menu shortcut.
 
 The patch author recommends disabling Windows compatibility mode for the ReBirth files. See the [original patch instructions](https://github.com/TheKikGen/REBIRTH-NOCD) for details.
 
