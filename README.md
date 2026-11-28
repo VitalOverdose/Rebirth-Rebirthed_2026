@@ -73,6 +73,12 @@ Your project folder/
 
 9. Run the resulting installer as an administrator and follow the bundled ReBirth setup. Launch ReBirth using the Start menu shortcut.
 
+By default, ReBirth is installed in `C:\ReBirth RB-338`. The ReBirth installer may not make that location clear.
+
+The Start menu shortcut should launch ReBirth correctly. If it doesn't, open `C:\ReBirth RB-338` and run `rblaunch.bat` directly. This starts ReBirth using the no-CD patch.
+
+![Contents of the installed ReBirth folder](FinaDir.png)
+
 The patch author recommends disabling Windows compatibility mode for the ReBirth files. See the [original patch instructions](https://github.com/TheKikGen/REBIRTH-NOCD) for details.
 
 **Display tip:** If ReBirth's interface looks too small, try increasing Windows display scaling to 150–200%, depending on your monitor size and resolution. You can adjust this under **Settings → System → Display → Scale**.
