@@ -1,5 +1,7 @@
 # ReBirth ReBirthed 2026
 
+![ReBirth RB-338 interface](RR2026.png)
+
 ReBirth RB-338 helped put a virtual studio on the desktop, bringing the sound and hands-on spirit of classic drum machines and bass synths to a whole generation of music makers. This little project is a tribute to that piece of music-making history: an Inno Setup script for bringing together ReBirth 2.0.1 and a community no-CD patch in one Windows installer that you can build yourself.
 
 Huge thanks to **Propellerhead Software** for creating ReBirth, and to **[TheKikGen](https://github.com/TheKikGen/REBIRTH-NOCD)** for the no-CD patch and the work that helps keep ReBirth usable on modern Windows. The patch also addresses the old Windows Help screen that can cause a crash on first launch. Please visit the original repository for its instructions, updates and full credit.
