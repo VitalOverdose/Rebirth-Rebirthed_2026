@@ -26,15 +26,48 @@ The Drive link is a folder, not a verified direct link to a particular ZIP. ReBi
 
 ## Build the installer
 
-1. Install Inno Setup and download this repository.
-2. Create an `Everything` folder alongside `Rebirth_Setup.iss`. Place the following files inside it, using these exact names:
-   - `ReBirth RB-338 2.0.1 Installer (64-bit).exe`
-   - `RB20FUL.DAT`
-   - `RB20UPD.DAT`
-   - `rebirth.ico`
-3. Put the contents of the downloaded no-CD patch repository in `Everything\REBIRTH-NOCD-main\`, including `rblaunch.bat` and the patch launcher files.
-4. Open `Rebirth_Setup.iss` in Inno Setup and compile it. The resulting `ReBirth_RB-338_Complete_Setup.exe` is written alongside the script.
-5. Run the resulting installer as an administrator and follow the bundled ReBirth setup. Launch ReBirth using the Start menu shortcut.
+1. In your project folder create a folder called `Everything`
+2. My Rebirth-Rebirthed_2026 repository containing `Rebirth_Setup.iss`.
+3. Add Rebirth_Setup.iss into your project folder next to your folder `Everything`
+4. Extract the rebirth zip into your 'Everything' folder
+5. Extract the contents of the downloaded no-CD patch repository in `Everything\REBIRTH-NOCD-main\`, including `rblaunch.bat` and the patch launcher files.
+
+you should now have a project folder structure like this
+
+Your project folder/
+├── Rebirth_Setup.iss
+└── Everything/
+    ├── ReBirth RB-338 2.0.1 Installer (64-bit).exe
+    ├── RB20FUL.DAT
+    ├── RB20UPD.DAT
+    ├── rebirth.ico
+    ├── other extracted ReBirth files and folders
+    └── REBIRTH-NOCD-main/
+        ├── rblaunch.bat
+        ├── PatchLauncher32.exe
+        └── other patch files
+
+6. Install Inno Setup 
+7. Open `Rebirth_Setup.iss` in Inno Setup and compile it. 
+8. The fully compiled `ReBirth_RB-338_Complete_Setup.exe` is written alongside the script.
+
+you should now have this
+
+Your project folder/
+├── Rebirth_Setup.iss
+├── ReBirth_RB-338_Complete_Setup.exe <<------This is your final installer for Rebirth
+└── Everything/
+    ├── ReBirth RB-338 2.0.1 Installer (64-bit).exe
+    ├── RB20FUL.DAT
+    ├── RB20UPD.DAT
+    ├── rebirth.ico
+    ├── other extracted ReBirth files and folders
+    └── REBIRTH-NOCD-main/
+        ├── rblaunch.bat
+        ├── PatchLauncher32.exe
+        └── other patch files
+
+8. Run the resulting installer as an administrator and follow the bundled ReBirth setup. Launch ReBirth using the Start menu shortcut.
 
 The patch author recommends disabling Windows compatibility mode for the ReBirth files. See the [original patch instructions](https://github.com/TheKikGen/REBIRTH-NOCD) for details.
 
