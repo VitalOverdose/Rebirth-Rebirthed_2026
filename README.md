@@ -16,6 +16,7 @@ So you will be downloading 3 things
 
 To start this off go make yourself a empty folder for you put your project files into. Call it whatever, the names not important.
 
+
 ## Downloads
 
 - **ReBirth files:** [Google Drive download folder](https://drive.google.com/drive/folders/1muEbBjOEPWV8sfCPhCAeE2MOysGMLiUH?usp=sharing), linked directly from TheKikGen's README. Look there for the ReBirth package; the build expects the 64-bit installer and the two disc data files listed below.
@@ -27,7 +28,7 @@ To start this off go make yourself a empty folder for you put your project files
 1. Open the [no-CD patch repository](https://github.com/TheKikGen/REBIRTH-NOCD).
 2. Click the green **Code** button near the top of the file list.
 3. In the menu that opens, click **Download ZIP**.
-4. Save the ZIP file; you will extract it into your `Everything` folder in the steps below.
+4. Save the ZIP file; you will be extracting it into project folder in the steps below.
 
 ![GitHub patch repository showing the Code menu and Download ZIP option](PatchGit.jpg)
 
