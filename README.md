@@ -17,9 +17,11 @@ So you will be downloading 3 things
 To start this off go make yourself a empty folder for you put your project files into. Call it whatever, the names not important.
 
 
-## Downloads
+## Downloads (3 Items)
 
 - **ReBirth files:** [Google Drive download folder](https://drive.google.com/drive/folders/1muEbBjOEPWV8sfCPhCAeE2MOysGMLiUH?usp=sharing), linked directly from TheKikGen's README. Look there for the ReBirth package; the build expects the 64-bit installer and the two disc data files listed below.
+<img width="974" height="715" alt="image" src="https://github.com/user-attachments/assets/af415b99-d220-4498-8cdc-5a7c482989bb" />
+
 - **No-CD patch:** [TheKikGen/REBIRTH-NOCD](https://github.com/TheKikGen/REBIRTH-NOCD). Download the repository files, including the launcher executables.
 - **Build tool:** [Inno Setup](https://jrsoftware.org/isinfo.php).
 
