@@ -10,7 +10,7 @@ Thanks also to whoever prepared and shared the ReBirth download linked by the pa
 
 ## How to build your windows 64 installer
 **So you will be downloading 4 things**
-- The Script: i made that will copile all the files into a single .exe you can run and install Rebirth.  (Its called Rebirth_Setup.iss)
+- The Script: i made that will compile all the files into a single .exe you can run and install Rebirth.  (Its called Rebirth_Setup.iss)
 - The Zip: containing the cutdown rebirth original install files
 - The entire patch repository: No-CD patch from Git, this is the magic that lets you run rebirth after installed (props to the guys who put this together)
 - Ino Setup : this is a free well used install builder which uses the script you downloaded in step 1 to compile everything into a single .exe which will be your own personal install file for rebirth.
