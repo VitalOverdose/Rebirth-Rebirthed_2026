@@ -20,13 +20,12 @@ To start this off go make yourself a empty folder for you put your project files
 
 ## Downloads (4 Items)
 
- **1 The Installer script** The Download `Rebirth_Setup.iss` from this repository.
+ **1 The Installer script** The Download `Rebirth_Setup.iss` from this repository: https://github.com/VitalOverdose/Rebirth-Rebirthed_2026/tree/main
 <img width="974" height="715" alt="image" src="https://github.com/user-attachments/assets/af415b99-d220-4498-8cdc-5a7c482989bb" />
 
 - **2 ReBirth files:** [Google Drive download folder](https://drive.google.com/drive/folders/1muEbBjOEPWV8sfCPhCAeE2MOysGMLiUH?usp=sharing), linked directly from TheKikGen's README. Look there for the ReBirth package; the build expects the 64-bit installer and the two disc data files listed below.
 
 - **3 No-CD patch:** [TheKikGen/REBIRTH-NOCD](https://github.com/TheKikGen/REBIRTH-NOCD). Download the repository files, including the launcher executables.
-- **4 Build tool:** [Inno Setup](https://jrsoftware.org/isinfo.php).
 
 ### Downloading the no-CD patch from GitHub
 
@@ -37,51 +36,29 @@ To start this off go make yourself a empty folder for you put your project files
 
 ![GitHub patch repository showing the Code menu and Download ZIP option](PatchGit.jpg)
 
-The Drive link is a folder, not a verified direct link to a particular ZIP. ReBirth, its disc data, the patch binaries and the finished installer are not included in this repository.
+- **4 Build tool:** [Inno Setup](https://jrsoftware.org/isinfo.php).
 
 ## Build the installer
 
-1. Add Rebirth_Setup.iss into your project folder next to your folder `Everything`
-2. Extract the rebirth zip into your 'Everything' folder
-3. Extract the contents of the downloaded no-CD patch repository in `Everything\REBIRTH-NOCD-main\`, including `rblaunch.bat` and the patch launcher files.
+1. Add Rebirth_Setup.iss into your project folder NEXT to your folder `Everything`
+<img width="458" height="140" alt="image" src="https://github.com/user-attachments/assets/19d09acb-4274-42cb-8338-97abb44bdb31" />
 
-you should now have a project folder structure like this
+2. Extract the rebirth zip from the google drive link into your 'Everything' folder
+3. Extract the contents of the downloaded no-CD patch repository into your 'Everything' folder
 
-```text
-Your project folder/
-├── Rebirth_Setup.iss
-└── Everything/
-    ├── ReBirth RB-338 2.0.1 Installer (64-bit).exe
-    ├── RB20FUL.DAT
-    ├── RB20UPD.DAT
-    ├── rebirth.ico
-    ├── other extracted ReBirth files and folders
-    └── REBIRTH-NOCD-main/
-        ├── rblaunch.bat
-        ├── PatchLauncher32.exe
-        └── other patch files
-```
+Inside your folder "Everything" you should now have a project folder structure like this
+
+<img width="617" height="839" alt="image" src="https://github.com/user-attachments/assets/69a388dc-b0e1-4ddd-80ac-dd12c4296726" />
 
 4. Install Inno Setup 
-5. Open `Rebirth_Setup.iss` in Inno Setup and compile it. 
+5. Open `Rebirth_Setup.iss` with Inno Setup and compile it. You should just be able to doubble click on the script and "Ino" will open with the script loaded. If not open Ino and load the script using the menu bar. 
+<img width="648" height="788" alt="image" src="https://github.com/user-attachments/assets/aaafcec5-d70e-41af-bbb0-312e72c7350e" />
+
 6. The fully compiled `ReBirth_RB-338_Complete_Setup.exe` is written alongside the script.
 
-you should now have this
+**you should now have this**
+<img width="629" height="238" alt="image" src="https://github.com/user-attachments/assets/024b4aee-e4e4-4fa0-b061-fe75e1e6b492" />
 
-```text
-Your project folder/
-├── Rebirth_Setup.iss
-├── ReBirth_RB-338_Complete_Setup.exe <<------This is your final installer for Rebirth
-└── Everything/
-    ├── ReBirth RB-338 2.0.1 Installer (64-bit).exe
-    ├── RB20FUL.DAT
-    ├── RB20UPD.DAT
-    ├── rebirth.ico
-    ├── other extracted ReBirth files and folders
-    └── REBIRTH-NOCD-main/
-        ├── rblaunch.bat
-        ├── PatchLauncher32.exe
-        └── other patch files
 ```
 
 7. Run the resulting installer as an administrator and follow the bundled ReBirth setup. Launch ReBirth using the Start menu shortcut.
