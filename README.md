@@ -15,7 +15,8 @@ Thanks also to whoever prepared and shared the ReBirth download linked by the pa
 - The entire patch repository: No-CD patch from Git, this is the magic that lets you run rebirth after installed (props to the guys who put this together)
 - Ino Setup : this is a free well used install builder which uses the script you downloaded in step 1 to compile everything into a single .exe which will be your own personal install file for rebirth.
 
-To start this off go make yourself a empty folder for you put your project files into. Call it whatever, the names not important.
+To start this off go make yourself a empty folder for you put your project files into. Call it whatever, then creat a folder called "Everything" inside.
+<img width="690" height="330" alt="image" src="https://github.com/user-attachments/assets/06237b50-34fa-4d5e-83a6-5abce210e8e9" />
 
 ## Downloads (4 Items)
 
@@ -40,10 +41,9 @@ The Drive link is a folder, not a verified direct link to a particular ZIP. ReBi
 
 ## Build the installer
 
-1. In your project folder create a folder called `Everything`
-2. Add Rebirth_Setup.iss into your project folder next to your folder `Everything`
-3. Extract the rebirth zip into your 'Everything' folder
-4. Extract the contents of the downloaded no-CD patch repository in `Everything\REBIRTH-NOCD-main\`, including `rblaunch.bat` and the patch launcher files.
+1. Add Rebirth_Setup.iss into your project folder next to your folder `Everything`
+2. Extract the rebirth zip into your 'Everything' folder
+3. Extract the contents of the downloaded no-CD patch repository in `Everything\REBIRTH-NOCD-main\`, including `rblaunch.bat` and the patch launcher files.
 
 you should now have a project folder structure like this
 
@@ -62,9 +62,9 @@ Your project folder/
         └── other patch files
 ```
 
-5. Install Inno Setup 
-6. Open `Rebirth_Setup.iss` in Inno Setup and compile it. 
-7. The fully compiled `ReBirth_RB-338_Complete_Setup.exe` is written alongside the script.
+4. Install Inno Setup 
+5. Open `Rebirth_Setup.iss` in Inno Setup and compile it. 
+6. The fully compiled `ReBirth_RB-338_Complete_Setup.exe` is written alongside the script.
 
 you should now have this
 
@@ -84,7 +84,7 @@ Your project folder/
         └── other patch files
 ```
 
-8. Run the resulting installer as an administrator and follow the bundled ReBirth setup. Launch ReBirth using the Start menu shortcut.
+7. Run the resulting installer as an administrator and follow the bundled ReBirth setup. Launch ReBirth using the Start menu shortcut.
 
 By default, ReBirth is installed in `C:\ReBirth RB-338`. The ReBirth installer may not make that location clear.
 
