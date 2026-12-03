@@ -9,21 +9,23 @@ Huge thanks to **Propellerhead Software** for creating ReBirth, and to **[TheKik
 Thanks also to whoever prepared and shared the ReBirth download linked by the patch project. Your work makes it much easier for people to revisit this classic. We haven't been able to verify the package creator's name, so if you know who should be credited, please let us know.
 
 ## How to build your windows 64 installer
-So you will be downloading 3 things
+**So you will be downloading 4 things**
+- The Script: i made that will copile all the files into a single .exe you can run and install Rebirth.  (Its called Rebirth_Setup.iss)
 - The Zip: containing the cutdown rebirth original install files
-- The entire patch repository: No-CD patch from Git (props to the guys who put this together)
-- Ino Setup : this is a install builder which i have made a script for thats going to make you a single exe file to install Rebirth on win 64. Its called Rebirth_Setup.iss. Rebirth_Setup.iss is basically a set of instructions for "ino setup" on how to build your installer and bypass the CD check (its expecting rebirth to be run from a cd)
+- The entire patch repository: No-CD patch from Git, this is the magic that lets you run rebirth after installed (props to the guys who put this together)
+- Ino Setup : this is a free well used install builder which uses the script you downloaded in step 1 to compile everything into a single .exe which will be your own personal install file for rebirth.
 
 To start this off go make yourself a empty folder for you put your project files into. Call it whatever, the names not important.
 
+## Downloads (4 Items)
 
-## Downloads (3 Items)
-
-- **1 ReBirth files:** [Google Drive download folder](https://drive.google.com/drive/folders/1muEbBjOEPWV8sfCPhCAeE2MOysGMLiUH?usp=sharing), linked directly from TheKikGen's README. Look there for the ReBirth package; the build expects the 64-bit installer and the two disc data files listed below.
+ **1 The Installer script** The Download `Rebirth_Setup.iss` from this repository.
 <img width="974" height="715" alt="image" src="https://github.com/user-attachments/assets/af415b99-d220-4498-8cdc-5a7c482989bb" />
 
-- **2 No-CD patch:** [TheKikGen/REBIRTH-NOCD](https://github.com/TheKikGen/REBIRTH-NOCD). Download the repository files, including the launcher executables.
-- **3 Build tool:** [Inno Setup](https://jrsoftware.org/isinfo.php).
+- **2 ReBirth files:** [Google Drive download folder](https://drive.google.com/drive/folders/1muEbBjOEPWV8sfCPhCAeE2MOysGMLiUH?usp=sharing), linked directly from TheKikGen's README. Look there for the ReBirth package; the build expects the 64-bit installer and the two disc data files listed below.
+
+- **3 No-CD patch:** [TheKikGen/REBIRTH-NOCD](https://github.com/TheKikGen/REBIRTH-NOCD). Download the repository files, including the launcher executables.
+- **4 Build tool:** [Inno Setup](https://jrsoftware.org/isinfo.php).
 
 ### Downloading the no-CD patch from GitHub
 
@@ -39,10 +41,9 @@ The Drive link is a folder, not a verified direct link to a particular ZIP. ReBi
 ## Build the installer
 
 1. In your project folder create a folder called `Everything`
-2. Download `Rebirth_Setup.iss` from this repository.
-3. Add Rebirth_Setup.iss into your project folder next to your folder `Everything`
-4. Extract the rebirth zip into your 'Everything' folder
-5. Extract the contents of the downloaded no-CD patch repository in `Everything\REBIRTH-NOCD-main\`, including `rblaunch.bat` and the patch launcher files.
+2. Add Rebirth_Setup.iss into your project folder next to your folder `Everything`
+3. Extract the rebirth zip into your 'Everything' folder
+4. Extract the contents of the downloaded no-CD patch repository in `Everything\REBIRTH-NOCD-main\`, including `rblaunch.bat` and the patch launcher files.
 
 you should now have a project folder structure like this
 
@@ -61,9 +62,9 @@ Your project folder/
         └── other patch files
 ```
 
-6. Install Inno Setup 
-7. Open `Rebirth_Setup.iss` in Inno Setup and compile it. 
-8. The fully compiled `ReBirth_RB-338_Complete_Setup.exe` is written alongside the script.
+5. Install Inno Setup 
+6. Open `Rebirth_Setup.iss` in Inno Setup and compile it. 
+7. The fully compiled `ReBirth_RB-338_Complete_Setup.exe` is written alongside the script.
 
 you should now have this
 
@@ -83,7 +84,7 @@ Your project folder/
         └── other patch files
 ```
 
-9. Run the resulting installer as an administrator and follow the bundled ReBirth setup. Launch ReBirth using the Start menu shortcut.
+8. Run the resulting installer as an administrator and follow the bundled ReBirth setup. Launch ReBirth using the Start menu shortcut.
 
 By default, ReBirth is installed in `C:\ReBirth RB-338`. The ReBirth installer may not make that location clear.
 
